@@ -1,10 +1,73 @@
-﻿bin/
+﻿## .NET / Visual Studio / WinUI 3 / Build & Packaging
+bin/
 obj/
+bld/
+publish/
+artifacts/
 AppPackages/
-*.user
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+[Aa][Rr][Mm]/
+[Aa][Rr][Mm]64/
+[Ll]og/
+[Ll]ogs/
 .vs/
+*.user
+*.suo
+*.userosscache
+*.userprefs
+*.sln.docstates
+*.publishsettings
+*.cache
+*.log
+*.tmp
+*.nupkg
+*.snupkg
+*.binlog
+
+## Testing & Crash Dumps
+TestResults/
+*.trx
+*.coverage
+*.vstest
+*.crash
+
+## Certificates, Secrets & Environment
 *.pfx
+cert/
+.env
+.env.*
+
+## Local Databases
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+*.duckdb
+*.duckdb.wal
+
+## Node / Frontend Build
+node_modules/
+dist/
+
+## Installer / Packaging Artifacts
 setup-x64.iss
 setup-arm64.iss
-cert/
-artifacts/
+payload_checksums.json
+
+## JetBrains / VS Code
+.idea/
+*.sln.iml
+*.DotSettings.user
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+
+## OS files
+Thumbs.db
+Desktop.ini
+.DS_Store
